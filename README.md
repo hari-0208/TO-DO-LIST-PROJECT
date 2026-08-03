@@ -1,16 +1,58 @@
-# React + Vite
+# ✅ React Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo List application built using React.js** to manage daily tasks with a clean and interactive user interface.
 
-Currently, two official plugins are available:
+## 🎯 About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project was created to practice **React fundamentals and component-based development**.
+Users can add, update, complete, and delete tasks dynamically.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Add new tasks
+* Edit tasks
+* Delete tasks
+* Mark tasks as completed
+* Dynamic task updates
+* Responsive design
+* Clean and simple UI
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
+* Git & GitHub
+
+## ⚙️ Implementation Details
+
+* Built reusable React components
+* Managed application state using React Hooks
+* Used `useState` for task management
+* Used `useEffect` for data handling
+* Implemented event handling
+* Created responsive layouts using CSS
+
+## 📈 Learning Outcomes
+
+* Learned React component structure
+* Improved state management skills
+* Practiced React Hooks and event handling
+* Understood CRUD operations in frontend applications
+* Built an interactive React application
+
+## 🌐 Live Demo
+
+Check out the live application here:
+
+🔗 https://hari-0208.github.io/TO-DO-LIST-PROJECT/
+
+## 👨‍💻 Author
+
+**Hariharan S**
+
+Frontend Developer
+
+**Skills:** React.js | JavaScript | HTML | CSS
